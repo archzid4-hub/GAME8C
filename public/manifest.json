@@ -1,0 +1,22 @@
+{
+  "short_name": "SpaceSurvivors",
+  "name": "Space Survivors - Space Action Game",
+  "icons": [
+    {
+      "src": "pwa-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "pwa-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0A001F",
+  "theme_color": "#0A001F",
+  "display": "standalone",
+  "orientation": "any",
+  "description": "Game survival aksi luar angkasa offline & online."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Space Survivors Game",
+  "description": "An addictive top-down space action survival game with modular weapon upgrades, retro audio synth, and fluid animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
